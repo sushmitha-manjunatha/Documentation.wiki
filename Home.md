@@ -125,7 +125,7 @@ To assign devices based on CPU, follow the instructions given below:
 1. Click on **Submit** button to add the device to the selected CPU group.
 
 
-
+[sushmitha291987@gmail.com](mailto:sushmitha291987@gmail.com)
 
 
 
