@@ -1,7 +1,5 @@
 # Table of Contents
 1. [Device Discovery](#device-discovery)
-2. [My topic subtitle](#my-topic-subtitle)
-3. [My topic subtitle](#my-topic-subtitle)
 
 
 
