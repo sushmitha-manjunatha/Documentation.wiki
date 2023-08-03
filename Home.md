@@ -1,3 +1,10 @@
+# Table of Contents
+1. [Device Discovery](#device-discovery)
+2. [My topic subtitle](#my-topic-subtitle)
+3. [My topic subtitle](#my-topic-subtitle)
+
+
+
 # Device Discovery
 ## Introduction 
 Device Discovery is a process of locating any device or interface connected in a network. This process provides detailed hardware and software information and helps an administrator/user to manage all the devices in the network. To discover a device, it has to be first added to the network.
