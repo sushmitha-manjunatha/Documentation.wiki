@@ -6,14 +6,17 @@ This PowerPoint presentation provides a brief overview on effectively implementi
 
 ![image](https://github.com/user-attachments/assets/a8c671e0-046d-4a87-a51d-f3d61eccee12)
 
-![image](https://github.com/user-attachments/assets/19919ccd-e4d9-4031-8ee5-f589bdafbdd3)
+![image](https://github.com/user-attachments/assets/b71df1c3-cc8c-4340-a54a-8c6fc7a9ac2c)
 
-![image](https://github.com/user-attachments/assets/526a932a-2718-4e21-835b-7f52a2764e02)
+![image](https://github.com/user-attachments/assets/d84789f7-5562-4c85-a2f2-98c9b3126c64)
 
-![image](https://github.com/user-attachments/assets/5c4127ae-b030-428a-be3e-d4738cfd1921)
+![image](https://github.com/user-attachments/assets/c16bf07b-ca44-45a4-908f-62014e21d28a)
 
-![image](https://github.com/user-attachments/assets/2f2cc191-89e7-49c1-9afb-3766d88af975)
+![image](https://github.com/user-attachments/assets/caaf1c39-19c7-4a5c-8251-097046efe03d)
 
-![image](https://github.com/user-attachments/assets/bc818586-ed19-4698-9fe5-2b9a8e8f15e0)
+![image](https://github.com/user-attachments/assets/8818036d-08bd-4cb1-9ccd-ffdbdd744891)
+
+
+
 
 
